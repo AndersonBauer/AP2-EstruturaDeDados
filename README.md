@@ -1,1 +1,1 @@
-# AP2-EstruturaDeDados
+Membros do GRUPO ==  Anderson Bauer, Suelen Daitx & Marcel Gonçalves;
